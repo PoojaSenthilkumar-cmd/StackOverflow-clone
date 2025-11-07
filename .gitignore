@@ -1,0 +1,30 @@
+# Node modules
+/frontend/node_modules/
+
+# Build output
+/frontend/build/
+/frontend/dist/
+
+# Logs
+/frontend/logs
+/frontend/*.log
+/frontend/npm-debug.log*
+
+# Environment variables
+/frontend/.env
+
+# IDE specific files
+/.vscode/
+/.idea/
+
+# Java specific files
+/backend/*.class
+/backend/*.jar
+/backend/*.war
+/backend/*.ear
+/backend/*.iml
+/backend/target/
+
+# Other
+.DS_Store
+Thumbs.db

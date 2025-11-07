@@ -1,0 +1,17 @@
+stack-overflow-clone
+├── backend
+│   ├── src
+│   │   ├── test
+│   │   │   └── java
+│   │   │       └── com
+│   │   │           └── stackoverflow
+│   │   │               └── controllers
+│   │   │                   ├── UserControllerTest.java
+│   │   │                   ├── QuestionControllerTest.java
+│   │   │                   ├── AnswerControllerTest.java
+│   │   │                   ├── CommentControllerTest.java
+│   │   │                   ├── VoteControllerTest.java
+│   │   │                   └── TagControllerTest.java
+│   ├── pom.xml
+│   └── .gitignore
+└── README.md
